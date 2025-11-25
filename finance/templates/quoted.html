@@ -1,0 +1,20 @@
+{% extends "layout.html" %}
+{% block title %}
+    Quoted
+{% endblock %}
+{% block main %}
+    <table class="table table-striped">
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Price</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>{{ quote.name }}</td>
+                <td>{{ quote.price }}</td>
+            </tr>
+        </tbody>
+    </table>
+{% endblock %}

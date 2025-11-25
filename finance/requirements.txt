@@ -1,0 +1,14 @@
+asttokens==3.0.0
+codefind==0.1.7
+configparser==7.2.0
+executing==2.2.1
+giving==0.4.3
+Jinja2==3.1.6
+julia==0.6.2
+MarkupSafe==3.0.3
+numpy==2.3.3
+PyFoam==2023.7
+reactivex==4.0.4
+six==1.16.0
+typing_extensions==4.15.0
+varname==0.15.0
